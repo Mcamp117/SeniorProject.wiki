@@ -1,10 +1,10 @@
-#User
-*UserId
-*UserName
-*UserEmail
-*UserPhone
-*UserPassword
-*UserDescription
-*UserMentorMentee
-*UserType(Alumni,Student,Faculty,Outside)
-*UserProfileImage
+# User
+* UserId
+* UserName
+* UserEmail
+* UserPhone
+* UserPassword
+* UserDescription
+* UserMentorMentee
+* UserType(Alumni,Student,Faculty,Outside)
+* UserProfileImage
